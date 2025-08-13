@@ -1,0 +1,8 @@
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\bin\Debug\MyPracticeConsoleApp.exe.config
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\bin\Debug\MyPracticeConsoleApp.exe
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\bin\Debug\MyPracticeConsoleApp.pdb
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\obj\Debug\MyPracticeConsoleApp.csproj.AssemblyReference.cache
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\obj\Debug\MyPracticeConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\obj\Debug\MyPracticeConsoleApp.exe
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\obj\Debug\MyPracticeConsoleApp.pdb
+C:\Users\Kunal\source\repos\MyPracticeConsoleApp\MyPracticeConsoleApp\obj\Debug\MyPracticeConsoleApp.exe.config
